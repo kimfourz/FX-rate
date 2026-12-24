@@ -1,8 +1,8 @@
 {
  "source": "Open Exchange Rates",
  "rate_time_kst": "2026-12-25 04:00",
- "fetched_at_utc": "2026-12-24T19:21:34Z",
- "fetched_at_kst": "2026-12-25 04:21",
+ "fetched_at_utc": "2026-12-24T19:41:36Z",
+ "fetched_at_kst": "2026-12-25 04:41",
  "usd_per_unit": {
   "AED": 0.2722940776,
   "AFN": 0.0149111532,
